@@ -1,29 +1,46 @@
-# README
+# Myleage
 
-## Overview
+A mobile-first vehicle maintenance dashboard. Track service intervals, log maintenance, and own your data — 100% client-side, no account required.
 
-Welcome to the Myleage repository! This project aims to create a vehicle maintenance dashboard that helps users keep track of their car's service history, milestones, and maintenance expenses. The application is designed to be mobile-friendly and emphasizes data ownership and portability.
+**Live demo:** [GitHub Pages](https://m-saint.github.io/Myleage/) (after deployment)
 
-## Key Features
+## Features
 
-- **Vehicle Onboarding & Pre-Configurations**: Users can manually input their vehicle details or select from pre-configured profiles for popular car models.
-- **Maintenance Dashboard**: Provides a quick overview of the vehicle's health status with visual indicators for maintenance milestones.
-- **Service Logging & Bookkeeping**: Allows users to log service events, view a comprehensive ledger, and export history for professional reports.
-- **Data Portability**: Enables users to download their entire vehicle profile and import data from previous exports for easy transition.
+- **Vehicle onboarding** — manual setup with optional community profile pre-fill (profiles ship empty; add your own)
+- **Maintenance dashboard** — health score, odometer quick-update, needs-attention list
+- **Service logging** — log services with date, mileage, cost, shop/DIY, notes
+- **History ledger** — spending stats, monthly chart, filter/sort, edit/delete
+- **Data portability** — JSON export/import, print-ready history (Save as PDF via browser)
+- **Custom schedules** — add/edit/remove maintenance items in Settings
+
+## Tech stack
+
+- SvelteKit 2 + Svelte 5 (runes, snippets)
+- Pure SSG via `@sveltejs/adapter-static`
+- Vanilla CSS (zero runtime dependencies)
+- Vitest + Playwright + ESLint
+- GitHub Actions → GitHub Pages
+
+## Development
+
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm run build      # output to build/
+npm run preview    # preview production build
+npm run lint
+npm run test:unit
+npm run test:e2e
+```
 
 ## Documentation
 
-For more detailed information, please refer to the following documents in the repository:
+- [Product Requirements](Planning/Myleage_%20PRD.md)
+- [Technical Design](Planning/Myleage_%20TDD.md)
+- [Architecture](docs/ARCHITECTURE.md)
+- [Contributing / Profiles](CONTRIBUTING.md)
+- [Figma mockup](https://medium-puce-89478331.figma.site/)
 
-- **Product Requirements Document**: Provides a detailed overview of the project's objectives, target audience, and functional requirements. [View Document](https://github.com/m-saint/Myleage/blob/main/Planning/Myleage_%20PRD.md)
-- **Technical Design Document**: Outlines the project's architectural directives, tech stack, UX philosophy, and quality assurance processes. [View Document](https://github.com/m-saint/Myleage/blob/main/Planning/Myleage_%20TDD.md)
+## License
 
-## Design and Mockup
-
-The initial design for Myleage is available in Figma. You can access the mockup here: [Figma Mockup](https://medium-puce-89478331.figma.site/)
-
-## Feedback
-
-We value your feedback! Feel free to open an issue or submit a pull request if you have any suggestions or improvements.
-
-Thank you for your interest in Myleage!
+MIT

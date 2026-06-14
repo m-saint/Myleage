@@ -1,0 +1,17 @@
+{
+	"id": "example-vehicle",
+	"label": "Example Vehicle (replace with your car)",
+	"year": 2020,
+	"make": "Make",
+	"model": "Model",
+	"trim": "Trim",
+	"schedule": [
+		{
+			"name": "Oil Change",
+			"category": "Oil Change",
+			"iconKey": "oil",
+			"mileageInterval": 5000,
+			"monthInterval": 6
+		}
+	]
+}

@@ -1,0 +1,3 @@
+/* Global design tokens and resets — see lib/styles for component utilities */
+@import './lib/styles/tokens.css';
+@import './lib/styles/reset.css';

@@ -1,0 +1,29 @@
+{
+	"$schema": "http://json-schema.org/draft-07/schema#",
+	"title": "Myleage Vehicle Profile",
+	"description": "Community-contributed vehicle maintenance schedule template",
+	"type": "object",
+	"required": ["id", "label", "year", "make", "model", "schedule"],
+	"properties": {
+		"id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+		"label": { "type": "string", "minLength": 1 },
+		"year": { "type": "integer", "minimum": 1900, "maximum": 2100 },
+		"make": { "type": "string", "minLength": 1 },
+		"model": { "type": "string", "minLength": 1 },
+		"trim": { "type": "string" },
+		"schedule": {
+			"type": "array",
+			"items": {
+				"type": "object",
+				"required": ["name", "category", "iconKey"],
+				"properties": {
+					"name": { "type": "string" },
+					"category": { "type": "string" },
+					"iconKey": { "type": "string" },
+					"mileageInterval": { "type": "number", "minimum": 1 },
+					"monthInterval": { "type": "number", "minimum": 1 }
+				}
+			}
+		}
+	}
+}
